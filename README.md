@@ -307,6 +307,12 @@ Practice:
 
 <img width="640" alt="" src="https://github.com/user-attachments/assets/c7ecd98b-e686-4c12-947d-5e083437e5e1" />
 
+<br/>
+
+<img width="224" alt="" src="https://github.com/user-attachments/assets/d8cb4da5-5926-4dc7-b215-26ae14c30d9d" />
+
+<br/>
+
 <img src="https://capsule-render.vercel.app/api?type=rounded&height=100&color=0:1e3a5f,100:4169E1&text=Audentes%20Fortuna%20Iuvat&fontSize=26&fontColor=D4AF37&animation=fadeIn&desc=Fortune%20Favors%20the%20Bold&descSize=15&descColor=B0C4DE" width="100%"/>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a1929,100:4169E1&height=120&section=footer" width="100%"/>
