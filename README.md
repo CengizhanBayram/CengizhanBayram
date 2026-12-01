@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=250&section=header&text=CENGIZHAN%20BAYRAM&fontSize=62&fontColor=fff&animation=fadeIn&fontAlignY=36&desc=LLM%20Efficiency%20and%20Mechanistic%20Interpretability&descSize=18&descAlignY=56" width="100%"/>
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3400&pause=1000&color=00D9FF&center=true&vCenter=true&multiline=true&repeat=true&width=900&height=130&lines=Making+language+models+cheaper+to+run;Understanding+what+breaks+when+you+compress+them;Retrieval+heads+-+Quantization+-+KV+cache" alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3400&pause=1000&color=00D9FF&center=true&vCenter=true&multiline=true&repeat=true&width=900&height=130&lines=Making+language+models+cheaper+to+run;Understanding+what+breaks+when+you+compress+them;Audentes+Fortuna+Iuvat" alt="Typing SVG" /></a>
 
 <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="1000">
 
@@ -54,7 +54,7 @@ class Researcher:
                 "spend bits and KV cache only on those")
 
     def motto(self):
-        return "Audentes Fortuna Iuvat"
+        return "Audentes Fortuna Iuvat - Fortune Favors the Bold"
 ```
 
 <div align="center">
@@ -207,11 +207,11 @@ Release:    open weights
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
 
-## ⚡ STACK
+## ⚡ TECH STACK & SKILLS
 
 <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="900">
 
-### Research and interpretability
+### 🧠 Research and interpretability
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=FFD43B)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
@@ -220,7 +220,7 @@ Release:    open weights
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
 
-### Quantization and inference
+### ⚙️ Quantization and inference
 
 ![GPTQModel](https://img.shields.io/badge/GPTQModel-00D9FF?style=for-the-badge)
 ![AWQ](https://img.shields.io/badge/AWQ-8B5CF6?style=for-the-badge)
@@ -229,18 +229,39 @@ Release:    open weights
 ![ONNX](https://img.shields.io/badge/ONNX-005CED?style=for-the-badge&logo=onnx&logoColor=white)
 ![NeMo](https://img.shields.io/badge/NVIDIA_NeMo-76B900?style=for-the-badge&logo=nvidia&logoColor=white)
 
-### Systems and serving
+### 🤖 LLMs and agentic frameworks
+
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
+![HuggingFace](https://img.shields.io/badge/Hugging_Face-FFD21F?style=for-the-badge&logoColor=000)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge)
+![LlamaIndex](https://img.shields.io/badge/LlamaIndex-8B5CF6?style=for-the-badge)
+![AutoGen](https://img.shields.io/badge/AutoGen-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)
+![CrewAI](https://img.shields.io/badge/CrewAI-FF6B6B?style=for-the-badge)
+![LLaMA](https://img.shields.io/badge/LLaMA-0467DF?style=for-the-badge&logo=meta&logoColor=white)
+
+### 🎙️ Speech AI and audio
+
+![Whisper](https://img.shields.io/badge/Whisper-412991?style=for-the-badge&logo=openai&logoColor=white)
+![TTS](https://img.shields.io/badge/Text--to--Speech-FF6B6B?style=for-the-badge&logo=google&logoColor=white)
+![Audio](https://img.shields.io/badge/Audio_Processing-1DB954?style=for-the-badge&logo=spotify&logoColor=white)
+
+### 🗄️ Databases, cloud and serving
 
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
 ![FAISS](https://img.shields.io/badge/FAISS-0467DF?style=for-the-badge&logo=meta&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge)
-![Whisper](https://img.shields.io/badge/Whisper-412991?style=for-the-badge&logo=openai&logoColor=white)
+![Pinecone](https://img.shields.io/badge/Pinecone-000000?style=for-the-badge)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=for-the-badge&logo=microsoft-azure&logoColor=white)
+![GCP](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
 
-## 📊 GITHUB ACTIVITY
+## 📊 GITHUB STATISTICS
 
 <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="900">
 
@@ -254,13 +275,27 @@ Release:    open weights
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
 
+## 🎓 CERTIFICATIONS & ACHIEVEMENTS
+
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="900">
+
+[![Microsoft Azure Fundamentals](https://img.shields.io/badge/Microsoft-Azure_Fundamentals_(AZ--900)-0078D4?style=for-the-badge&logo=microsoft-azure&logoColor=white)](https://learn.microsoft.com/certifications/azure-fundamentals/)
+[![Azure AI Fundamentals](https://img.shields.io/badge/Microsoft-Azure_AI_Fundamentals_(AI--900)-0078D4?style=for-the-badge&logo=microsoft-azure&logoColor=white)](https://learn.microsoft.com/certifications/azure-ai-fundamentals/)
+
+[![LangChain](https://img.shields.io/badge/DeepLearning.AI-LangChain:_Chat_with_Your_Data-FF6F00?style=for-the-badge&logo=deeplearning.ai&logoColor=white)](https://www.deeplearning.ai/)
+[![ML Bootcamp](https://img.shields.io/badge/Akbank_LAB-Machine_Learning_Bootcamp-00D9FF?style=for-the-badge&logo=python&logoColor=white)](https://www.akbank.com)
+
+[![Computer Vision](https://img.shields.io/badge/Udemy-Computer_Vision_with_OpenCV4-A435F0?style=for-the-badge&logo=udemy&logoColor=white)](https://www.udemy.com)
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
+
 ## 💼 EXPERIENCE
 
 <table>
 <tr>
 <td align="center" width="33%">
 <img src="https://img.icons8.com/fluency/96/000000/artificial-intelligence.png" width="46"/><br/>
-<b>Mergenova Yazilim</b><br/>
+<b>Mergenova Yazılım</b><br/>
 <sub>AI/ML Engineer</sub><br/>
 <sup>Dec 2025 - TODO</sup>
 </td>
@@ -305,15 +340,106 @@ Practice:
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
 
-<img width="640" alt="" src="https://github.com/user-attachments/assets/c7ecd98b-e686-4c12-947d-5e083437e5e1" />
+## 📬 LET'S CONNECT!
+
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="900">
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect_with_me-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/cengizhan-bayram-a66009223)
+[![Email](https://img.shields.io/badge/Email-Drop_a_message-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:cengizhanbayramtr@gmail.com)
+[![Website](https://img.shields.io/badge/Website-Research_profile-0A1929?style=for-the-badge&logo=githubpages&logoColor=00D9FF)](https://cengizhanbayram.github.io)
+[![Medium](https://img.shields.io/badge/Medium-Read_my_articles-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@cenghanbayram35)
+
+<br/>
+
+**📧 cengizhanbayramtr@gmail.com** | **📍 Konya, Türkiye**
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
+
+### 💬 Random Dev Quote
+
+![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
+
+### 🐍 Contribution Graph
+
+![Snake animation](https://raw.githubusercontent.com/CengizhanBayram/CengizhanBayram/output/github-contribution-grid-snake-dark.svg)
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
+
+---
+
+<br/>
+
+<img width="650" alt="" src="https://github.com/user-attachments/assets/c7ecd98b-e686-4c12-947d-5e083437e5e1" />
+
+### ⚡ AUDENTES FORTUNA IUVAT ⚡
+**Fortune Favors the Bold**
+
+*In the spirit of ancient heroes who dared to challenge fate,*
+*I forge ahead with courage and determination*
+
+<br/>
+
+### ⚔️ AMAT VICTORIA CURAM ⚔️
+**Victory Loves Preparation**
+
+*As Athena taught wisdom through preparation,*
+*excellence emerges from relentless dedication and craft*
+
+<br/>
+
+### 🔥 PER ASPERA AD ASTRA 🔥
+**Through Hardships to the Stars**
+
+*Like the journey of Odysseus, every obstacle conquered*
+*becomes a stepping stone to greatness beyond imagination*
 
 <br/>
 
 <img width="224" alt="" src="https://github.com/user-attachments/assets/d8cb4da5-5926-4dc7-b215-26ae14c30d9d" />
 
+---
+
+<img src="https://capsule-render.vercel.app/api?type=soft&height=160&color=0:1e3a5f,100:0a1929&text=ENGINEERING%20PHILOSOPHY&fontSize=40&fontColor=D4AF37&animation=fadeIn&desc=Building%20with%20Purpose%20and%20Precision&descSize=16&descColor=B0C4DE" width="100%"/>
+
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=rounded&height=100&color=0:1e3a5f,100:4169E1&text=Audentes%20Fortuna%20Iuvat&fontSize=26&fontColor=D4AF37&animation=fadeIn&desc=Fortune%20Favors%20the%20Bold&descSize=15&descColor=B0C4DE" width="100%"/>
+> *"The finest AI models are not mere mathematical marvels with perfect scores on distant benchmarks.*
+> *They are **living tools** that solve **tangible problems**, serving humanity in production*
+> *with **unwavering reliability**, **blazing speed**, and **elegant grace**."*
+
+<br/>
+
+**True engineering excellence lies not in complexity, but in creating systems that**
+**stand the test of real-world demands and improve lives every single day.**
+
+<br/>
+
+### ⚡ MY SACRED MISSION ⚡
+
+🚀 **Building the future, one model at a time**
+🧠 **Pushing boundaries of what AI can achieve**
+🌟 **Making advanced technology accessible and practical**
+
+<br/>
+
+---
+
+<img src="https://capsule-render.vercel.app/api?type=soft&height=160&color=0:0a1929,100:1e3a5f&text=CURRENTLY%20FORGING&fontSize=45&fontColor=D4AF37&animation=fadeIn&desc=Where%20Innovation%20Meets%20Implementation&descSize=16&descColor=B0C4DE" width="100%"/>
+
+<br/>
+
+🎓 **MSc Researcher - Konya Technical University**
+📍 **Konya, Türkiye 🇹🇷 - Ancient Iconium**
+📧 **cengizhanbayramtr@gmail.com**
+🌐 **Making large models small enough to actually run**
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=rounded&height=100&color=0:1e3a5f,100:4169E1&text=Code%20with%20Passion%20-%20Build%20with%20Purpose&fontSize=22&fontColor=D4AF37&animation=fadeIn" width="100%"/>
+
+<br/>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a1929,100:4169E1&height=120&section=footer" width="100%"/>
 
